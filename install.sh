@@ -2,7 +2,7 @@
 # install.sh — Install todo CLI
 #
 # Remote install (client one-liner — no files needed):
-#   curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/master/install.sh | bash
 #
 # Local install (developer, after deno task build):
 #   bash install.sh dist/todo-macos-arm64
@@ -97,7 +97,7 @@ for arg in "$@"; do
     --uninstall | -u) uninstall ;;
     --help | -h)
       echo "Usage:"
-      echo "  curl -fsSL https://raw.githubusercontent.com/$GITHUB_REPO/main/install.sh | bash"
+      echo "  curl -fsSL https://raw.githubusercontent.com/$GITHUB_REPO/master/install.sh | bash"
       echo "  bash install.sh [<local-binary>] [--uninstall]"
       exit 0
       ;;
@@ -179,4 +179,4 @@ else
 fi
 
 echo -e "\n  ${CYAN}Data stored at:${RESET}  ~/.deno-todos.db"
-echo -e "  ${CYAN}To uninstall:${RESET}    bash <(curl -fsSL https://raw.githubusercontent.com/$GITHUB_REPO/main/install.sh) --uninstall\n"
+echo -e "  ${CYAN}To uninstall:${RESET}    bash <(curl -fsSL https://raw.githubusercontent.com/$GITHUB_REPO/master/install.sh) --uninstall\n"

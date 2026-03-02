@@ -10,12 +10,12 @@ Data is stored locally at `~/.deno-todos.db`. Nothing leaves your machine.
 Paste this in your terminal and press Enter:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/juanpavasgarzon/todo-console/master/install.sh | bash
 ```
 
 > Requires **macOS** or **Linux**. No other software needed.
 
-The installer automatically detects your OS and chip (Apple Silicon, Intel, ARM).
+The installer automatically detects your OS and chip (Apple Silicon, Intel, ARM) and downloads the correct binary from [GitHub Releases](https://github.com/juanpavasgarzon/todo-console/releases/latest).
 
 ### Add `todo` to your PATH
 
@@ -200,7 +200,7 @@ todo list --all    # see full picture
 ## Uninstall
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/install.sh) --uninstall
+bash <(curl -fsSL https://raw.githubusercontent.com/juanpavasgarzon/todo-console/master/install.sh) --uninstall
 ```
 
 Your data file (`~/.deno-todos.db`) is **not** deleted. Remove it manually if needed:
