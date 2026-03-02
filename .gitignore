@@ -1,0 +1,34 @@
+# Deno
+dist/
+.deno/
+deno.lock
+
+# Build artifacts
+*.bin
+target/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.local
+
+# Database
+~/.deno-todos.db
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

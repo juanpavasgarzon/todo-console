@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(deno run --allow-read --allow-write --allow-env main.ts list)",
+      "Bash(deno run --allow-read --allow-write --allow-env main.ts done 1)",
+      "Bash(deno run --allow-read --allow-write --allow-env main.ts done 4)",
+      "Bash(deno run --allow-read --allow-write --allow-env main.ts list --all)",
+      "Bash(deno run --allow-read --allow-write --allow-env main.ts stats)",
+      "Bash(deno run --allow-read --allow-write --allow-env main.ts clear)",
+      "Bash(deno check main.ts)"
+    ]
+  }
+}
